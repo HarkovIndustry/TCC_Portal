@@ -1,0 +1,64 @@
+
+To add a new user ID, you have to make a Javascript object [NOTE: do not use JSON]
+
+Here's the sample syntax
+```
+const objectName = {
+    name: 'studentName',
+    course: 'BACHELOR OF SCIENCE IN <course>',
+    IDNumber: 'idNumber',
+    info: [
+        {
+            level: 'yearLevel', sy: 'schoolYear', sem: 'yearSemester', status: 'Approved',
+            subjects: [
+                {code: 'code', desc: description', mid: 'midtermGrade', fin: 'finalGrade'},
+                {code: 'code', desc: description', mid: 'midtermGrade', fin: 'finalGrade'},
+                {code: 'code', desc: description', mid: 'midtermGrade', fin: 'finalGrade'},
+                {code: 'code', desc: description', mid: 'midtermGrade', fin: 'finalGrade'},
+                {code: 'code', desc: description', mid: 'midtermGrade', fin: 'finalGrade'},
+                // you can add as many subjects as you want !
+            ]
+        }, // you can add as many semesters info you want !
+    ]
+}
+```
+
+
+Look for the sample to ***details/student_20224033.js***
+in that example, we created the object separately then imported in the 
+***index.html*** >> ```<head> <script> const student_detaials = [student_20224033]; </script> </head>```
+
+CHARACTER to REMEMBER:
+`{}` is an object, `[]` is an array.
+
+OBJECTS
+{
+    field1: 'field1Value',
+    field2: 'field2Value',
+    // you can add as many fields you want
+}
+accessible via ```objectName.fieldName```
+
+ARRAYS
+[
+    data1,
+    data2,
+    // you can add as many datas you want
+]
+accessible via ```arrayName[index]```
+
+REMEMBER to keep the sub-data(javascript) before the <body> elements, then put the logic(javascript) before te </body>
+
+
+
+~~~~~~
+Request: Michael Echavez
+Live Website: https://pano-corporation.github.io/TCC_Portal/
+Files Download: https://www.mediafire.com/file/jpmwcnw4wglnu4x/TCC_Portal%2528from-Harkov_to-MichaelEchavez%2529.rar/file
+
+>> Harkov Projects <<
+~~~~~
+
+
+
+
